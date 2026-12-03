@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | DriveNow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">Drive<span>Now.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Our Cars</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="booking.html" class="nav-button">Book Now</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Contact Hero -->
+        <section class="page-hero">
+            <p class="section-tag">GET IN TOUCH</p>
+            <h1>Contact Our Team</h1>
+            <p>We are here to help you plan your next journey.</p>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+
+            <div class="contact-info">
+                <span class="car-category">CONTACT INFORMATION</span>
+
+                <h2>Let's Talk About Your Journey</h2>
+
+                <p class="contact-intro">
+                    Have questions about our vehicles or rental services?
+                    Send us a message and our team will be happy to assist.
+                </p>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h3>Our Location</h3>
+                        <p>Add your business address here</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <h3>Phone Number</h3>
+                        <p>Add your business phone number</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div>
+                        <h3>Email Address</h3>
+                        <p>Add your business email address</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contactForm" class="contact-form">
+
+                <h2>Send Us a Message</h2>
+
+                <div class="form-group">
+                    <label for="contactName">Full Name</label>
+                    <input type="text" id="contactName"
+                           placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Email Address</label>
+                    <input type="email" id="contactEmail"
+                           placeholder="Your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactSubject">Subject</label>
+                    <input type="text" id="contactSubject"
+                           placeholder="What is this about?" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactText">Your Message</label>
+                    <textarea id="contactText" rows="5"
+                              placeholder="Write your message here..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Send Message
+                </button>
+
+                <p id="contactMessage" class="form-message"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 DriveNow. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
